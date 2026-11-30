@@ -50,7 +50,7 @@ Each of these is optional and lives in `playwright-custom`:
 	```json
 	{
 		"liferayOverrides": {
-			"@playwright/test": "1.56.1"
+			"@playwright/test": "1.65.2"
 		},
 		"private": true
 	}
