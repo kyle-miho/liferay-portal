@@ -7,6 +7,12 @@ set -o pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")"
 
 function main {
+	rsync \
+		--archive \
+		--delete \
+		"${PWD}/../modules/test/playwright/core/" \
+		"${PWD}/liferay-sample-workspace/playwright-liferay/core"
+
 	refresh_workspaces "${PWD}"
 	refresh_workspaces "${PWD}/../../liferay-portal-master-private/workspaces"
 }
