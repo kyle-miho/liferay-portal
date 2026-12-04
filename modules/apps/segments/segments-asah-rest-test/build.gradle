@@ -10,8 +10,8 @@ dependencies {
 	testIntegrationImplementation project(":apps:portal-odata:portal-odata-api")
 	testIntegrationImplementation project(":apps:portal-vulcan:portal-vulcan-api")
 	testIntegrationImplementation project(":apps:segments:segments-api")
+	testIntegrationImplementation project(":apps:segments:segments-asah-rest-api")
+	testIntegrationImplementation project(":apps:segments:segments-asah-rest-client")
 	testIntegrationImplementation project(":apps:segments:segments-test-util")
-	testIntegrationImplementation project(":dxp:apps:segments:segments-asah-rest-api")
-	testIntegrationImplementation project(":dxp:apps:segments:segments-asah-rest-client")
 	testIntegrationImplementation project(":test:arquillian-extension-junit-bridge")
 }

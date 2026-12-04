@@ -79,7 +79,7 @@ do
 done
 ```
 
-Leave out `modules/dxp/apps/saml/saml-admin-rest-test` and every module under `modules/sdk`. Convert each module to its Gradle project path with `sed "s#^modules/##; s#/#:#g"`. Keep two sorted lists. The first holds the test compile tasks. A task is the project path followed by `:compileTestJava` for a `src/test` consumer, or by `:compileTestIntegrationJava` for a `src/testIntegration` consumer. An example is `apps:blogs:blogs-test:compileTestIntegrationJava`. The second list holds the deprecated consumers.
+Leave out `modules/apps/saml/saml-admin-rest-test` and every module under `modules/sdk`. Convert each module to its Gradle project path with `sed "s#^modules/##; s#/#:#g"`. Keep two sorted lists. The first holds the test compile tasks. A task is the project path followed by `:compileTestJava` for a `src/test` consumer, or by `:compileTestIntegrationJava` for a `src/testIntegration` consumer. An example is `apps:blogs:blogs-test:compileTestIntegrationJava`. The second list holds the deprecated consumers.
 
 Assert the search root before believing an empty result. `git grep` exits 1 with no output both for a clean scan and for a pathspec that matches nothing, so a search from the wrong directory returns, byte for byte, what a genuinely clean scan returns:
 
