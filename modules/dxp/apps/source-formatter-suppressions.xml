@@ -4,5 +4,6 @@
 	<source-check>
 		<suppress checks="GradleDependencyArtifactsCheck" files="sharepoint-soap/sharepoint-soap-repository/build\.gradle" />
 		<suppress checks="GradleRestClientModuleDependenciesCheck" files="search-experiences/search-experiences-rest-client/build\.gradle" />
+		<suppress checks="JavaVariableTypeCheck" files="portal/portal-license-test/src/testIntegration/java/com/liferay/portal/license/test/BaseLicenseTestCase\.java" />
 	</source-check>
 </suppressions>
