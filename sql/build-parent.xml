@@ -14,7 +14,7 @@
 				<equals arg1="${build.profile}" arg2="dxp" />
 			</or>
 			<then>
-				<gradle-execute dir="${project.dir}/modules" task=":dxp:apps:portal:portal-dao-db:jar" />
+				<gradle-execute dir="${project.dir}/modules" task=":apps:portal:portal-dao-db:jar" />
 
 				<path id="db.builder.classpath">
 					<fileset
