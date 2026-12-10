@@ -10,5 +10,5 @@
 export default [
 	'modules/apps/calendar/calendar-web',
 	'modules/apps/portal-search/portal-search-web',
-	'modules/dxp/apps/portal-workflow/portal-workflow-kaleo-designer-web',
+	'modules/apps/portal-workflow/portal-workflow-kaleo-designer-web',
 ];
