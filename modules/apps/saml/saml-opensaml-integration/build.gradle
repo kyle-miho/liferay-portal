@@ -50,11 +50,11 @@ dependencies {
 	compileOnly project(":core:petra:petra-lang")
 	compileOnly project(":core:petra:petra-reflect")
 	compileOnly project(":core:petra:petra-string")
-	compileOnly project(":dxp:apps:saml:saml-api")
-	compileOnly project(":dxp:apps:saml:saml-persistence-api")
+	compileOnly project(":apps:saml:saml-api")
+	compileOnly project(":apps:saml:saml-persistence-api")
 	testImplementation group: "com.liferay.portal", name: "com.liferay.portal.impl", version: "default"
 	testImplementation project(":apps:static:portal-configuration:portal-configuration-persistence-api")
-	testImplementation project(":dxp:apps:saml:saml-persistence-service")
+	testImplementation project(":apps:saml:saml-persistence-service")
 }
 
 liferayOSGi {

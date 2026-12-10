@@ -434,39 +434,39 @@ modules/core/portal-jsp-engine/    @liferay-core-infra
 modules/core/portal-web/    @liferay-core-infra
 modules/core/shielded-container-api/    @liferay-core-infra
 modules/core/shielded-container-impl/    @liferay-core-infra
-modules/dxp/apps/akismet/    @liferay-content-management
-modules/dxp/apps/analytics/    @liferay-ac
+modules/apps/akismet/    @liferay-content-management
+modules/apps/analytics/    @liferay-ac
 modules/dxp/apps/antivirus/    @liferay-appsec
-modules/dxp/apps/commerce/    @liferay-commerce
+modules/apps/commerce/    @liferay-commerce
 modules/dxp/apps/commerce-avalara/    @liferay-commerce
-modules/dxp/apps/commerce-demo-pack/    @liferay-commerce
+modules/apps/commerce-demo-pack/    @liferay-commerce
 modules/dxp/apps/commerce-punchout/    @liferay-commerce
 modules/dxp/apps/content-marketing-platform/    @liferay-bpm
 modules/dxp/apps/digital-sales-room/    @liferay-commerce
-modules/dxp/apps/document-library-opener/    @liferay-content-management
-modules/dxp/apps/enterprise-product-notification/
+modules/apps/document-library-opener/    @liferay-content-management
+modules/apps/enterprise-product-notification/
 modules/dxp/apps/frontend-theme/    @liferay-platform-experience
-modules/dxp/apps/multi-factor-authentication/    @liferay-appsec
+modules/apps/multi-factor-authentication/    @liferay-appsec
 modules/dxp/apps/osb/osb-faro/    @liferay-ac
 modules/dxp/apps/osb/osb-site-initializer/    @liferay-site-management
 modules/dxp/apps/osb/osb-testray/
-modules/dxp/apps/portal/
-modules/dxp/apps/portal/portal-dao-db    @liferay-database-infra
-modules/dxp/apps/portal-reports-engine-console/    @liferay-bpm
-modules/dxp/apps/portal-rules-engine-drools/    @liferay-bpm
+modules/apps/portal/
+modules/apps/portal/portal-dao-db    @liferay-database-infra
+modules/apps/portal-reports-engine-console/    @liferay-bpm
+modules/apps/portal-rules-engine-drools/    @liferay-bpm
 modules/dxp/apps/portal-search-elasticsearch-cross-cluster-replication/    @liferay-search
 modules/dxp/apps/portal-search-elasticsearch-monitoring/    @liferay-search
 modules/dxp/apps/portal-search-learning-to-rank/    @liferay-search
 modules/dxp/apps/portal-search-similar-results/    @liferay-search
 modules/dxp/apps/portal-search-tuning/    @liferay-search
-modules/dxp/apps/portal-security-audit/    @liferay-appsec
-modules/dxp/apps/portal-workflow/    @liferay-bpm
-modules/dxp/apps/portal-workflow-kaleo-forms/    @liferay-bpm
-modules/dxp/apps/salesforce-connector/
-modules/dxp/apps/saml/    @liferay-appsec
-modules/dxp/apps/scim/    @liferay-appsec
+modules/apps/portal-security-audit/    @liferay-appsec
+modules/apps/portal-workflow/    @liferay-bpm
+modules/apps/portal-workflow-kaleo-forms/    @liferay-bpm
+modules/apps/salesforce-connector/
+modules/apps/saml/    @liferay-appsec
+modules/apps/scim/    @liferay-appsec
 modules/dxp/apps/search-experiences/    @liferay-search
-modules/dxp/apps/segments/    @liferay-ac
+modules/apps/segments/    @liferay-ac
 modules/dxp/apps/sharepoint-rest/    @liferay-content-management
 modules/dxp/apps/sharepoint-soap/    @liferay-content-management
 modules/frontend-sdk/    @liferay-frontend

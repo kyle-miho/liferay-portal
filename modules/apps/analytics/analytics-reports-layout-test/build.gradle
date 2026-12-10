@@ -1,5 +1,5 @@
 dependencies {
 	testIntegrationImplementation project(":apps:layout:layout-test-util")
-	testIntegrationImplementation project(":dxp:apps:analytics:analytics-reports-api")
+	testIntegrationImplementation project(":apps:analytics:analytics-reports-api")
 	testIntegrationImplementation project(":test:arquillian-extension-junit-bridge")
 }

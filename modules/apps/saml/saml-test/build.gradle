@@ -5,9 +5,9 @@ dependencies {
 	testIntegrationImplementation project(":apps:portal:portal-upgrade-test-util")
 	testIntegrationImplementation project(":apps:portal:portal-upload-test-util")
 	testIntegrationImplementation project(":apps:static:portal:portal-upgrade-api")
-	testIntegrationImplementation project(":dxp:apps:saml:saml-api")
-	testIntegrationImplementation project(":dxp:apps:saml:saml-impl")
-	testIntegrationImplementation project(":dxp:apps:saml:saml-opensaml-integration")
-	testIntegrationImplementation project(":dxp:apps:saml:saml-persistence-api")
+	testIntegrationImplementation project(":apps:saml:saml-api")
+	testIntegrationImplementation project(":apps:saml:saml-impl")
+	testIntegrationImplementation project(":apps:saml:saml-opensaml-integration")
+	testIntegrationImplementation project(":apps:saml:saml-persistence-api")
 	testIntegrationImplementation project(":test:arquillian-extension-junit-bridge")
 }

@@ -16,5 +16,5 @@ dependencies {
 	compileOnly project(":core:petra:petra-io")
 	compileOnly project(":core:petra:petra-sql-dsl-api")
 	compileOnly project(":core:petra:petra-string")
-	compileOnly project(":dxp:apps:portal-reports-engine-console:portal-reports-engine-console-api")
+	compileOnly project(":apps:portal-reports-engine-console:portal-reports-engine-console-api")
 }

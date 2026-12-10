@@ -14,5 +14,5 @@ dependencies {
 	compileOnly project(":apps:users-admin:users-admin-api")
 	compileOnly project(":core:petra:petra-io")
 	compileOnly project(":core:petra:petra-string")
-	compileOnly project(":dxp:apps:commerce:commerce-organization-api")
+	compileOnly project(":apps:commerce:commerce-organization-api")
 }

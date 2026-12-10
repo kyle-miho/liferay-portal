@@ -30,6 +30,6 @@ dependencies {
 	compileOnly project(":core:petra:petra-lang")
 	compileOnly project(":core:petra:petra-sql-dsl-api")
 	compileOnly project(":core:petra:petra-string")
-	compileOnly project(":dxp:apps:portal-workflow:portal-workflow-kaleo-metrics-integration")
-	compileOnly project(":dxp:apps:portal-workflow:portal-workflow-metrics-api")
+	compileOnly project(":apps:portal-workflow:portal-workflow-kaleo-metrics-integration")
+	compileOnly project(":apps:portal-workflow:portal-workflow-metrics-api")
 }
