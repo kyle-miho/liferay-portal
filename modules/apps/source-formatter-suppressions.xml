@@ -5,6 +5,7 @@
 		<suppress checks="ComponentExposureCheck" files="asset/asset-publisher-web/src/main/java/com/liferay/asset/publisher/web/internal/configuration/AssetPublisherSelectionStyleConfigurationUtil\.java" />
 		<suppress checks="InnerExceptionClassCheck" files="data-engine/data-engine-rest-api/src/main/java/com/liferay/data/engine/rest/resource/exception/DataDefinitionValidationException\.java" />
 		<suppress checks="InnerExceptionClassCheck" files="data-engine/data-engine-rest-api/src/main/java/com/liferay/data/engine/rest/resource/exception/DataLayoutValidationException\.java" />
+		<suppress checks="InnerExceptionClassCheck" files="document-library-opener/document-library-opener-onedrive-web/src/main/java/com/liferay/document/library/opener/onedrive/web/internal/exception/GraphServicePortalException\.java" />
 		<suppress checks="InnerExceptionClassCheck" files="dynamic-data-mapping/dynamic-data-mapping-api/src/main/java/com/liferay/dynamic/data/mapping/exception/StorageFieldValueException\.java" />
 		<suppress checks="InnerExceptionClassCheck" files="dynamic-data-mapping/dynamic-data-mapping-api/src/main/java/com/liferay/dynamic/data/mapping/expression/DDMExpressionException\.java" />
 		<suppress checks="InnerExceptionClassCheck" files="dynamic-data-mapping/dynamic-data-mapping-api/src/main/java/com/liferay/dynamic/data/mapping/validator/DDMFormLayoutValidationException\.java" />

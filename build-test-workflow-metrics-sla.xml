@@ -8,7 +8,7 @@
 	</target>
 
 	<target name="prepare-workflow-metrics-sla-osgi-configuration">
-		<property name="osgi.dependency.dir" value="${project.dir}/modules/dxp/apps/portal-workflow/portal-workflow-metrics-test/src/testFunctional/tests/dependencies" />
+		<property name="osgi.dependency.dir" value="${project.dir}/modules/apps/portal-workflow/portal-workflow-metrics-test/src/testFunctional/tests/dependencies" />
 
 		<copy
 			file="${osgi.dependency.dir}/${osgi.config.file.name}"

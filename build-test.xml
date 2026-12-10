@@ -11616,21 +11616,6 @@ org.apache.catalina.ha.session.level=INFO]]>
 									<arg value="-Dbuild.profile=${build.profile}" />
 								</gradle-execute>
 
-								<if>
-									<and>
-										<equals arg1="${osgi.app.name}" arg2="commerce" />
-										<not>
-											<contains string="@{app.dir}" substring="dxp" />
-										</not>
-									</and>
-									<then>
-										<gradle-execute dir="${project.dir}/modules/dxp/apps/${osgi.app.name}" task="deploy">
-											<arg value="clean" />
-											<arg value="-Dbuild.profile=${build.profile}" />
-										</gradle-execute>
-									</then>
-								</if>
-
 								<ant antfile="build.xml" dir="modules" target="build-app-lpkg">
 									<property name="app.name" value="${osgi.app.name}" />
 									<property name="output.dir" value="${liferay.home}/osgi/marketplace" />

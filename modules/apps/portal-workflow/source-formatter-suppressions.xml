@@ -3,5 +3,9 @@
 <suppressions>
 	<source-check>
 		<suppress checks="JavaCompanyScopedIdsCheck" files="portal-workflow-kaleo-service/src/main/java/com/liferay/portal/workflow/kaleo/internal/upgrade/v1_0_0/KaleoTaskInstanceTokenUpgradeProcess\.java" />
+		<suppress checks="JSONPackageJSONCheck" files="portal-workflow-kaleo-designer-web/package\.json" />
+		<suppress checks="PoshiPauseUsageCheck" files="portal-workflow-metrics-test/src/testFunctional/tests/WorkflowMetricsAllItemsList\.testcase" />
+		<suppress checks="PoshiPauseUsageCheck" files="portal-workflow-metrics-test/src/testFunctional/tests/WorkflowMetricsSLA\.testcase" />
+		<suppress checks="PoshiVariableNameCheck" files="portal-workflow-kaleo-designer-test/src/testFunctional/tests/Kaleodesigner\.testcase" />
 	</source-check>
 </suppressions>
