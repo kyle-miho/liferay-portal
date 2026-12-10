@@ -17,5 +17,5 @@ dependencies {
 	compileOnly project(":apps:portal-vulcan:portal-vulcan-api")
 	compileOnly project(":core:petra:petra-function")
 	compileOnly project(":core:petra:petra-string")
-	compileOnly project(":dxp:apps:analytics:analytics-reports-rest-api")
+	compileOnly project(":apps:analytics:analytics-reports-rest-api")
 }

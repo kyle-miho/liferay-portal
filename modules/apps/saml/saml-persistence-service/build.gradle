@@ -19,6 +19,6 @@ dependencies {
 	compileOnly project(":core:petra:petra-lang")
 	compileOnly project(":core:petra:petra-sql-dsl-api")
 	compileOnly project(":core:petra:petra-string")
-	compileOnly project(":dxp:apps:saml:saml-api")
-	compileOnly project(":dxp:apps:saml:saml-persistence-api")
+	compileOnly project(":apps:saml:saml-api")
+	compileOnly project(":apps:saml:saml-persistence-api")
 }

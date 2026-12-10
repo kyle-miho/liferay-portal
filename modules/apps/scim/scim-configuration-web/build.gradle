@@ -18,5 +18,5 @@ dependencies {
 	compileOnly project(":core:petra:petra-io")
 	compileOnly project(":core:petra:petra-reflect")
 	compileOnly project(":core:petra:petra-string")
-	compileOnly project(":dxp:apps:scim:scim-rest-api")
+	compileOnly project(":apps:scim:scim-rest-api")
 }

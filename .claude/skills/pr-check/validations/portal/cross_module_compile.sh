@@ -49,7 +49,7 @@ function main {
 					echo "${module} compileJava deprecated"
 				fi
 			done
-	} | grep --extended-regexp --invert-match "^(modules/dxp/apps/saml/saml-admin-rest-test|modules/sdk/)" | sort --unique > "${LOG_DIR}/consumer-tasks.txt"
+	} | grep --extended-regexp --invert-match "^(modules/apps/saml/saml-admin-rest-test|modules/sdk/)" | sort --unique > "${LOG_DIR}/consumer-tasks.txt"
 
 	if [ ! -s ${LOG_DIR}/consumer-tasks.txt ]
 	then

@@ -17,6 +17,6 @@ dependencies {
 	compileOnly project(":core:petra:petra-function")
 	compileOnly project(":core:petra:petra-lang")
 	compileOnly project(":core:petra:petra-string")
-	compileOnly project(":dxp:apps:commerce:commerce-machine-learning-api")
+	compileOnly project(":apps:commerce:commerce-machine-learning-api")
 	testCompileOnly group: "com.liferay.portal", name: "com.liferay.portal.impl", version: "default"
 }
